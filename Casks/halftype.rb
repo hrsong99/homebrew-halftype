@@ -1,6 +1,6 @@
 cask "halftype" do
-  version "0.1.25"
-  sha256 "cb72b59bbb9cfe8ad89e3f04b465304bcac0b46c5a103b48208215dc587a45ee"
+  version "0.1.26"
+  sha256 "ba5513b6db78f12841c8dd02492f90a9caff03c2ebb322c7c0cc326488e8ceb4"
 
   url "https://github.com/hrsong99/halftype/releases/download/v#{version}/Halftype.dmg"
   name "Halftype"
